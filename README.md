@@ -2,5 +2,5 @@ Program designed as a Quant Analyst under the guidance of Co-VPs of the Quant Te
 
 Program includes
 - Algorithm for pair trading based on Deltas
-  Tracked PnL
-  Backtesting
+- Tracked PnL
+- Backtesting
