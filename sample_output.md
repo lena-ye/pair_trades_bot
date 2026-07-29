@@ -1,3 +1,4 @@
+```
                                 Open       High        Low      Close     Volume  Dividends  Stock Splits     Delta
 Date                                                                                                               
 2026-06-30 00:00:00-04:00  21.442882  21.462618  20.298209  20.426493  131117200        0.0           0.0       NaN
@@ -69,3 +70,5 @@ Date
 Initial investment: $10000.00
 Ending capital:   $10167.19
 Profit/Loss:      $167.19
+
+```
