@@ -1,4 +1,4 @@
-# Pair Trading Experiment
+# Pair Trading Bot
 
 # Imports
 import yfinance as yf
@@ -8,14 +8,14 @@ import pandas as pd
 # pyinstaller has been installed
 
 # Get tickers
-ticker1 = yf.Ticker("AAPL")
-ticker2 = yf.Ticker("MSFT")
+ticker1 = yf.Ticker("T")
+ticker2 = yf.Ticker("VZ")
 print(ticker1.info)
 print(ticker2.info)
 
 # Get ticker data for the past 3 months
-data1 = ticker1.history(period="3mo")
-data2 = ticker2.history(period="3mo")
+data1 = ticker1.history(period="1mo")
+data2 = ticker2.history(period="1mo")
 
 # Enter at Delta = 0.02, Exit at Delta = 0.01
 data1["Delta"] = data1["Close"].pct_change()
@@ -28,7 +28,7 @@ BUY_THRESHOLD = 0.02
 SELL_THRESHOLD = -0.01
 INITIAL_CAPITAL = 10000
 
-for ticker_name, data in [("AAPL", data1), ("MSFT", data2)]:
+for ticker_name, data in [(ticker1, data1), (ticker2, data2)]:
 
     # initial setup
     data["Delta Signal"] = 0
