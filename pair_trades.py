@@ -13,7 +13,7 @@ ticker2 = yf.Ticker("VZ")
 print(ticker1.info)
 print(ticker2.info)
 
-# Get ticker data for the past 3 months
+# Get ticker data for the past month
 data1 = ticker1.history(period="1mo")
 data2 = ticker2.history(period="1mo")
 
